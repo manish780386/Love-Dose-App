@@ -1,3 +1,2 @@
-# Love-Dose-App
-
-# this app generate a lines for crush name 
+# Love Dose App
+React Native Application
